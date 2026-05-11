@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+.claude/settings.local.json
+data/raw/*.json
+data/filtered/*.json
+data/extracted/*.json
+data/clustered/*.json
+data/analyzed/*.json
+data/trends/*.json
+data/risks/*.json
+output/reports/*.md
+output/charts/*.png

@@ -1,0 +1,68 @@
+[
+  {
+    "date": "2026-05-11",
+    "validated_at": "2026-05-11T15:37:17.225113+00:00",
+    "status": "PASS",
+    "total_issues": 0,
+    "pipeline_duration": 50.306,
+    "issues": [],
+    "attribution": {},
+    "failure_chain": []
+  },
+  {
+    "date": "2026-05-11",
+    "validated_at": "2026-05-11T15:38:13.170119+00:00",
+    "status": "PASS",
+    "total_issues": 0,
+    "pipeline_duration": 47.435,
+    "issues": [],
+    "attribution": {},
+    "failure_chain": []
+  },
+  {
+    "date": "2026-05-11",
+    "validated_at": "2026-05-11T15:39:03.305750+00:00",
+    "status": "WARN",
+    "total_issues": 2,
+    "pipeline_duration": 45.0,
+    "issues": [
+      {
+        "stage": "7-report",
+        "type": "STAGE_FAILED",
+        "detail": "Template render error: undefined variable",
+        "root_cause": "Jinja2 模板渲染失败或上游数据缺失",
+        "fix": "检查 templates/report_template.md 语法，确认所有上游 Stage 输出有效。"
+      },
+      {
+        "stage": "8-visualize",
+        "type": "STAGE_FAILED",
+        "detail": "No data to visualize",
+        "root_cause": "matplotlib 字体或数据格式问题",
+        "fix": "检查中文字体配置，确认 Stage 2 输出的 categories/sentiment 非空。"
+      }
+    ],
+    "attribution": {
+      "Jinja2 模板渲染失败或上游数据缺失": [
+        "Template render error: undefined variable"
+      ],
+      "matplotlib 字体或数据格式问题": [
+        "No data to visualize"
+      ]
+    },
+    "failure_chain": [
+      "🔍 最早故障点: Stage 7-report",
+      "   ├─ STAGE_FAILED: Template render error: undefined variable",
+      "   └─ 下游影响: Stage 8-visualize 也出现异常"
+    ]
+  },
+  {
+    "date": "2026-05-11",
+    "validated_at": "2026-05-11T15:41:36.484846+00:00",
+    "status": "PASS",
+    "total_issues": 0,
+    "pipeline_duration": 49.733,
+    "issues": [],
+    "attribution": {},
+    "failure_chain": []
+  }
+]
